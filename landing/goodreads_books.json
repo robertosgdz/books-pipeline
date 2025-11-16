@@ -1,0 +1,92 @@
+[
+    {
+        "title": "Data Science for Business: What You Need to Know about Data Mining and Data-Analytic Thinking",
+        "book_url": "https://www.goodreads.com/book/show/17912916-data-science-for-business?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=1",
+        "author": "Foster Provost",
+        "rating": 4.13,
+        "ratings_count": 2623,
+        "isbn13": null,
+        "isbn10": null
+    },
+    {
+        "title": "Data Smart: Using Data Science to Transform Information into Insight",
+        "book_url": "https://www.goodreads.com/book/show/17682206-data-smart?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=2",
+        "author": "John W. Foreman",
+        "rating": 4.12,
+        "ratings_count": 1015,
+        "isbn13": null,
+        "isbn10": null
+    },
+    {
+        "title": "Data Science from Scratch: First Principles with Python",
+        "book_url": "https://www.goodreads.com/book/show/25407018-data-science-from-scratch?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=3",
+        "author": "Joel Grus",
+        "rating": 3.91,
+        "ratings_count": 1135,
+        "isbn13": null,
+        "isbn10": null
+    },
+    {
+        "title": "Mindmasters: The Data-Driven Science of Predicting and Changing Human Behavior",
+        "book_url": "https://www.goodreads.com/book/show/205905685-mindmasters?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=4",
+        "author": "Sandra Matz",
+        "rating": 4.04,
+        "ratings_count": 288,
+        "isbn13": null,
+        "isbn10": null
+    },
+    {
+        "title": "R for Data Science: Import, Tidy, Transform, Visualize, and Model Data",
+        "book_url": "https://www.goodreads.com/book/show/33399049-r-for-data-science?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=5",
+        "author": "Hadley Wickham",
+        "rating": 4.54,
+        "ratings_count": 1209,
+        "isbn13": null,
+        "isbn10": null
+    },
+    {
+        "title": "Doing Data Science: Straight Talk from the Frontline",
+        "book_url": "https://www.goodreads.com/book/show/17346997-doing-data-science?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=6",
+        "author": "Cathy O'Neil",
+        "rating": 3.74,
+        "ratings_count": 570,
+        "isbn13": null,
+        "isbn10": null
+    },
+    {
+        "title": "Numsense! Data Science for the Layman: No Math Added",
+        "book_url": "https://www.goodreads.com/book/show/34213247-numsense-data-science-for-the-layman?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=7",
+        "author": "Annalyn Ng",
+        "rating": 4.14,
+        "ratings_count": 615,
+        "isbn13": null,
+        "isbn10": null
+    },
+    {
+        "title": "Python Data Science Handbook: Essential Tools for Working with Data",
+        "book_url": "https://www.goodreads.com/book/show/26457146-python-data-science-handbook?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=8",
+        "author": "Jake VanderPlas",
+        "rating": 4.3,
+        "ratings_count": 661,
+        "isbn13": null,
+        "isbn10": null
+    },
+    {
+        "title": "Data Science (The MIT Press Essential Knowledge series)",
+        "book_url": "https://www.goodreads.com/book/show/36722689-data-science?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=9",
+        "author": "John D. Kelleher",
+        "rating": 3.9,
+        "ratings_count": 851,
+        "isbn13": null,
+        "isbn10": null
+    },
+    {
+        "title": "Becoming a Data Head: How to Think, Speak, and Understand Data Science, Statistics, and Machine Learning",
+        "book_url": "https://www.goodreads.com/book/show/56357967-becoming-a-data-head?from_search=true&from_srp=true&qid=qFl7LzMTAu&rank=10",
+        "author": "Alex J. Gutman",
+        "rating": 4.22,
+        "ratings_count": 423,
+        "isbn13": null,
+        "isbn10": null
+    }
+]

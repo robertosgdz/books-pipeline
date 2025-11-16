@@ -1,0 +1,10 @@
+# requirements.txt
+requests
+beautifulsoup4
+lxml
+pandas
+pyarrow
+python-dotenv
+selenium
+webdriver-manager
+selenium-stealth

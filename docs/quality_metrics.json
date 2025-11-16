@@ -1,0 +1,18 @@
+{
+    "filas_por_fuente": {
+        "goodreads": 10,
+        "google_books": 10
+    },
+    "filas_integradas_antes_deduplicacion": 20,
+    "filas_finales": 11,
+    "duplicados_encontrados": 9,
+    "nulos_por_campo_final": {
+        "title": 0.0,
+        "isbn13": 0.0,
+        "price_amount": 72.72727272727273
+    },
+    "validaciones": {
+        "porcentaje_isbn13_validos": 90.9090909090909,
+        "porcentaje_fechas_validas_iso": 90.9090909090909
+    }
+}
